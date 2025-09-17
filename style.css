@@ -1,0 +1,21 @@
+table, th, td{
+    border: solid black 1px;
+    border-collapse: collapse;
+    
+}
+td, th{
+    text-align: center;
+    min-width: 100px;
+    min-height: 50px;
+}
+
+
+footer{
+    color: red;
+}
+td{
+    color: green;
+}
+tfoot{
+    background-color: pink;
+}
